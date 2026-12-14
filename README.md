@@ -34,11 +34,11 @@ The output SVG's `width` and `height` match the ink bounding box exactly. The vi
 ## What it does, step by step
 
 1. Reads the entire SVG from stdin.
-2. Parses it with **librsvg** to extract declared dimensions and viewBox.
-3. Renders to an invisible **Cairo recording surface** — a surface that tracks every drawing operation without producing pixels. This gives the exact ink extents without allocating a full raster buffer.
-4. Measures the ink bounding box via `cairo_recording_surface_ink_extents`.
-5. Creates a new **Cairo SVG surface** sized to the ink box, translates the coordinate origin so the ink starts at (0, 0), and re-renders the original SVG into it.
-6. Writes the output SVG to stdout.
+1. Parses it with **librsvg** to extract declared dimensions and viewBox.
+1. Renders to an invisible **Cairo recording surface** — a surface that tracks every drawing operation without producing pixels. This gives the exact ink extents without allocating a full raster buffer.
+1. Measures the ink bounding box via `cairo_recording_surface_ink_extents`.
+1. Creates a new **Cairo SVG surface** sized to the ink box, translates the coordinate origin so the ink starts at (0, 0), and re-renders the original SVG into it.
+1. Writes the output SVG to stdout.
 
 If the SVG has no ink (blank canvas), the original dimensions are preserved unchanged.
 

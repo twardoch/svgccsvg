@@ -10,6 +10,7 @@ this_file: DEPENDENCIES.md
 - cmake: Build system generator for all platforms.
 
 ## Windows (MSYS2)
+
 - mingw-w64-x86_64-librsvg
 - mingw-w64-x86_64-cairo
 - mingw-w64-x86_64-pkg-config

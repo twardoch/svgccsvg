@@ -5,6 +5,7 @@ this_file: WORK.md
 # Work Log
 
 ## 2026-02-05
+
 - Created baseline project documentation (README, CHANGELOG, PLAN, TODO, WORK, DEPENDENCIES).
 - Build/test run:
   - `cmake -S . -B build -DCMAKE_BUILD_TYPE=Release` (configure ok).
